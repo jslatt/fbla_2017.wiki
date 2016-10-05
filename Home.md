@@ -1,1 +1,1 @@
-Welcome to the fbla wiki!
+Wiki for the FBLA Web Design / Coding & Programming Competitions
